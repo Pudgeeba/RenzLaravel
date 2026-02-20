@@ -1,0 +1,13 @@
+{
+    "about_us": {
+        "history": "<p>Barangay Bagbag was established in 1975, separating from the larger district of Novaliches. Named after the 'Bagbag' tree which was abundant in the area during the early settlement days. Over the decades, it has transformed from a quiet agricultural community into a bustling residential and commercial hub.<\/p>",
+        "mission": "<p>To provide efficient and transparent public service, promote peace and order, and ensure the general welfare of the community through sustainable programs and active constituent participation.<\/p>",
+        "vision": "<p>A progressive, safe, and eco-friendly community with empowered citizens, governed by transparent and accountable leaders.<\/p>"
+    },
+    "contact_us": {
+        "address": "123 Quirino Highway, Barangay Bagbag, Novaliches, Quezon City, Metro Manila",
+        "email": "info@barangaybagbag.gov.ph",
+        "phone": "(02) 8936-1234",
+        "hours": "Monday - Friday: 8:00 AM - 5:00 PM"
+    }
+}

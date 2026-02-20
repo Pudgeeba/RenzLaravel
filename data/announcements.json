@@ -1,0 +1,47 @@
+[
+    {
+        "id": "699486130b59a",
+        "title": "Ayuda This Saturday",
+        "date": "2026-02-21",
+        "category": "Health",
+        "status": "Published",
+        "summary": "<p><strong><em>Claim your ayudas this saturday morning,<\/em><\/strong> Feb 21, 2026 at 7am to 12 noon.<\/p>",
+        "details": "",
+        "target_audience": "All",
+        "image": "uploads\/announcements\/1771341331_relief_2020-07-19_23-05-12.jpg",
+        "created_at": "2026-02-17 16:15:31"
+    },
+    {
+        "id": "69947d008d740",
+        "title": "Basketball League",
+        "date": "2026-02-21",
+        "category": "Event",
+        "status": "Published",
+        "summary": "<p><span style=\"background-color: rgb(249, 250, 251); color: rgb(75, 85, 99);\">Join us this&nbsp;<\/span><strong style=\"background-color: rgb(249, 250, 251); color: rgb(75, 85, 99);\">Saturday, Feb 21, 2026<\/strong><span style=\"background-color: rgb(249, 250, 251); color: rgb(75, 85, 99);\">&nbsp;at&nbsp;<\/span><strong style=\"background-color: rgb(249, 250, 251); color: rgb(75, 85, 99);\"><em>The Brgy Bagbag Basketball Court<\/em><\/strong><span style=\"background-color: rgb(249, 250, 251); color: rgb(75, 85, 99);\">&nbsp;to witness a much awaited exciting match!<\/span><\/p>",
+        "details": "",
+        "target_audience": "All",
+        "image": "uploads\/announcements\/1771339008_52938328_1996254760484430_7421629742899527680_n.jpg"
+    },
+    {
+        "id": 1,
+        "title": "Power Interruption Advisory",
+        "date": "2026-02-20",
+        "category": "Utility",
+        "status": "Published",
+        "summary": "<p>Scheduled maintenance by MERALCO on Oct 22, 9AM-4PM.<\/p>",
+        "details": "Please be advised of a scheduled power interruption on October 22, 2024, from 9:00 AM to 4:00 PM. Affected areas include Purok 1, 2, and 3 due to line maintenance.",
+        "target_audience": "All",
+        "image": "uploads\/announcements\/1771340681_images.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Class Suspension",
+        "date": "2026-02-20",
+        "category": "Advisory",
+        "status": "Archived",
+        "summary": "<p>Classes at all levels are suspended tomorrow due to Typhoon.<\/p>",
+        "details": "Due to the expected heavy rainfall brought by Typhoon 'Gener', the City Mayor has declared suspension of classes in ALL LEVELS, both public and private schools.",
+        "target_audience": "All",
+        "image": "uploads\/announcements\/1771340731_FGtEV0MVgAItHpP.jpg"
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 101,
+        "title": "System Maintenance Scheduled",
+        "date": "Oct 25, 2024",
+        "category": "Infrastructure",
+        "status": "Scheduled",
+        "details": "Server downtime expected from 2AM to 4AM for OS patching."
+    },
+    {
+        "id": 102,
+        "title": "Database Backup Completed",
+        "date": "Oct 24, 2024",
+        "category": "Security",
+        "status": "Completed",
+        "details": "Weekly automated backup completed successfully. Size: 450MB."
+    },
+    {
+        "id": 103,
+        "title": "New MRF Policy Implementation",
+        "date": "Oct 20, 2024",
+        "category": "Policy",
+        "status": "Active",
+        "details": "Strict waste segregation policy enforced starting Nov 1. Inform content team to update guide."
+    }
+]
